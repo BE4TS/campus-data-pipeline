@@ -43,6 +43,20 @@ Work in progress. Started November 2026.
    python -m uvicorn api:app --reload   # start the API, open /docs
    python -m pytest                     # run tests
 
+### API endpoints
+| Endpoint | Returns |
+|---|---|
+| `/students` | All students (`reg_no`, `name`) |
+| `/at-risk` | Students under 65% attendance with an average mark under 12 |
+| `/attendance` | Attendance percentage for every student |
+
+Interactive docs: http://127.0.0.1:8000/docs
+
+### Dashboard
+Shows the number of students, the number flagged at risk, a table of the
+at-risk students, and a bar chart of attendance for the whole class. If the
+API is not running, the page says so instead of showing an error.
+
 ## How to run
 ## How to run
 1. Install: `pip install -r requirements.txt`
