@@ -53,6 +53,7 @@ Work in progress. Started November 2026.
 Interactive docs: http://127.0.0.1:8000/docs
 
 ### Dashboard
+![Dashboard](docs/dashboard.png)
 Shows the number of students, the number flagged at risk, a table of the
 at-risk students, and a bar chart of attendance for the whole class. If the
 API is not running, the page says so instead of showing an error.
